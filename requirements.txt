@@ -1,0 +1,26 @@
+# Core dependencies
+fastapi>=0.104.0
+uvicorn>=0.24.0
+pydantic>=2.5.0
+
+# OpenAPI parsing
+pyyaml>=6.0.1
+jsonschema>=4.20.0
+
+# Code analysis
+ast-comments>=1.2.0
+astroid>=3.0.0
+
+# CLI tools
+click>=8.1.7
+rich>=13.7.0
+typer>=0.9.0
+
+# Utilities
+requests>=2.31.0
+python-dotenv>=1.0.0
+
+# Development
+pytest>=7.4.3
+pytest-asyncio>=0.21.0
+black>=23.11.0
